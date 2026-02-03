@@ -27,9 +27,9 @@ export default function Header({
 
       {/* LOGO */}
       <Image
-        src="/logo.png"
-        alt="Barist.Ai"
-        width={140}
+        src="/coffeeailogo.png"
+        alt="Coffee.Ai"
+        width={180}
         height={50}
         className="cursor-pointer"
       />

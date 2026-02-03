@@ -7,13 +7,13 @@ export default function HeroSection() {
 
   const heroContent = {
     en: {
-      greeting: "Hi! I'm Barist.Ai",
+      greeting: "Hi! I'm Coffee.Ai",
       description:
         "I can help you with types of beans, brewing methods, regions and where to buy the best specialty coffees.",
       question: "What's your coffee question today?",
     },
     pt: {
-      greeting: "Olá! Sou o Barist.Ai",
+      greeting: "Olá! Sou o Coffee.Ai",
       description:
         "Posso ajudar você com tipos de torra, métodos de extração, regiões produtoras e onde comprar os melhores cafés especiais.",
       question: "Qual sua dúvida sobre café hoje?",
@@ -49,9 +49,9 @@ export default function HeroSection() {
       {/* Left Image */}
       <div className="flex-1 flex items-center justify-center lg:justify-start min-h-[240px] sm:min-h-[300px]">
         <img
-          src="/images/image.png"
-          alt="Barist.Ai Expert Barista"
-          className=" w-[295px]    -mt-3           
+          src="coffeecup.png"
+          alt="Coffee.Ai Expert Barista"
+          className=" w-[360px]  ml-3  -mt-3           
                       sm:w-[360px]              
                       md:w-[320px]        
                       lg:w-[300px] lg:pt-4 lg:mt-0   

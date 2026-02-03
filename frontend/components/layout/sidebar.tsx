@@ -477,12 +477,12 @@ export default function Sidebar({
         <div className="flex-1 overflow-y-auto px-4 py-4">
           {!user ? (
             <div className="flex flex-col items-center justify-center h-full">
-              <img src="/images/historyiconlogo.jpg" className="w-30 h-30 opacity-90" />
+              <img src="/historycoffeeai.png" className="w-30 h-30 opacity-90" />
             </div>
           ) : (
             <>
               <h3 className="text-xs font-bold mb-3 flex items-center gap-2">
-                <img src="/images/historyiconlogo.jpg" className="w-5 h-5" />
+                <img src="/historycoffeeai.png" className="w-5 h-5" />
                 {t.recentSearches}
               </h3>
 
@@ -540,12 +540,12 @@ export default function Sidebar({
         <div className="flex-1 overflow-y-auto px-4 py-4">
           {!user ? (
             <div className="flex flex-col items-center justify-center h-full">
-              <img src="/images/historyiconlogo.jpg" className="w-25 h-25 opacity-90" />
+              <img src="/historycoffeeai.png" className="w-45 h-35 opacity-90" />
             </div>
           ) : (
             <>
               <h3 className="text-xs font-bold mb-3 flex items-center gap-2">
-                <img src="/images/historyiconlogo.jpg" className="w-5 h-5" />
+                <img src="/historycoffeeai.png" className="w-8 h-5" />
                 {t.recentSearches}
               </h3>
 
