@@ -18,11 +18,10 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: "Barist.Ai - Premium Coffee Expert",
+  title: "Coffee.Ai - Premium Coffee Expert",
   description: "Your premium AI coffee expert - Brewing techniques, bean origins, extraction secrets, and more",
-  generator: "v0.app",
+  
 }
-
 export default function RootLayout({
   children,
 }: Readonly<{
